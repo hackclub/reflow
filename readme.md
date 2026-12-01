@@ -1,6 +1,6 @@
 # Reflow!
 
-It's a YSWS. You ship something, we ship something to you in return. Run by gh@pmnlla
+It was a YSWS. You ship something, we ship something to you in return. Run by gh@pmnlla
 
 ## Phase 1: Submit a design!
 
